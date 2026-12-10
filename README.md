@@ -322,8 +322,8 @@ request is checked with the engine present
 
 This package is archived on Zenodo. All versions:
 [10.5281/zenodo.25038798](https://doi.org/10.5281/zenodo.25038798); version 1.1.0:
-[10.5281/zenodo.25038799](https://doi.org/10.5281/zenodo.25038799). The preferred citation of
-the format is the one the engine repository gives in its `CITATION.cff`.
+[10.5281/zenodo.25038799](https://doi.org/10.5281/zenodo.25038799). To cite the AgenticSystemCore
+format itself, use the citation the engine repository gives in its `CITATION.cff`.
 
 ## Licence
 
