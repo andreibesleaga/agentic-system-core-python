@@ -12,7 +12,7 @@ differently (SemVer's `1.1.0-rc.1` is `1.1.0rc1` here).
 
 ## [Unreleased]
 
-## [1.1.1] - 2026-11-29
+## [1.1.1] - 2026-12-11
 
 A package-only patch that keeps this package in step with the engine package `1.1.1`. The
 specification stays `1.1.0` (`SPEC_VERSION`), and no check changes: the checkers report what
