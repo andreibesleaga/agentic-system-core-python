@@ -318,6 +318,13 @@ is absent: a fresh clone passes with those skipped, and a pull
 request is checked with the engine present
 ([docs/MAINTAINING.md](https://github.com/andreibesleaga/agentic-system-core-python/blob/main/docs/MAINTAINING.md)).
 
+## Citation
+
+This package is archived on Zenodo. All versions:
+[10.5281/zenodo.25038798](https://doi.org/10.5281/zenodo.25038798); version 1.1.0:
+[10.5281/zenodo.25038799](https://doi.org/10.5281/zenodo.25038799). To cite the AgenticSystemCore
+format itself, use the citation the engine repository gives in its `CITATION.cff`.
+
 ## Licence
 
 Apache-2.0. See `LICENSE`.
