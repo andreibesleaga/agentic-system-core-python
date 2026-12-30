@@ -14,10 +14,10 @@ Every rule identifier below is a rule of the AgenticSystemCore specification.
 
 # The PEP 440 spelling of the version; for a release it is the SemVer spelling too
 # (see README, "Version").
-__version__ = "1.1.1"
+__version__ = "1.1.2"
 
 #: The SemVer spelling of the package version, the one the Node package uses too.
-SEMVER_VERSION = "1.1.1"
+SEMVER_VERSION = "1.1.2"
 
 #: The specification version this package implements (spec/00-overview.md).
 SPEC_VERSION = "1.1.0"

@@ -12,6 +12,15 @@ differently (SemVer's `1.1.0-rc.1` is `1.1.0rc1` here).
 
 ## [Unreleased]
 
+## [1.1.2] - 2026-12-30
+
+A package-only patch that keeps this package in step with the engine package `1.1.2`. The
+specification stays `1.1.0` (`SPEC_VERSION`), and no check changes: the checkers report what
+1.1.1 reported. The two faults that the engine's 1.1.2 corrects, in its GitHub Action and in
+its SPARQL parser, were never in this package.
+
+- Changed: the package version is `1.1.2`; `agsc --version` prints `agsc 1.1.2 (Python package; specification 1.1.0)`.
+
 ## [1.1.1] - 2026-12-11
 
 A package-only patch that keeps this package in step with the engine package `1.1.1`. The
